@@ -77,6 +77,3 @@ Projet web consacré à la présentation de solutions numériques et à l'innova
 
 *Construire, apprendre et améliorer continuellement mes compétences.*
 
----
-
-*Construire, apprendre et améliorer continuellement mes compétences.*
