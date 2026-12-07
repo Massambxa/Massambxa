@@ -71,6 +71,11 @@ Projet web consacré à la présentation de solutions numériques et à l'innova
 
 - **Portfolio :** [massamba-portfolio.vercel.app](https://massamba-portfolio.vercel.app/)
 - **GitHub :** [@Massambxa](https://github.com/Massambxa)
+- **Email :** [masshd667@gmail.com](mailto:masshd667@gmail.com)
+
+---
+
+*Construire, apprendre et améliorer continuellement mes compétences.*
 
 ---
 
